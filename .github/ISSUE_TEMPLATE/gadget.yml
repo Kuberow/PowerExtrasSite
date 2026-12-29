@@ -1,0 +1,47 @@
+name: Share a gadget
+description: Show off something you built, or enter a contest
+labels: ["gadget"]
+body:
+  - type: markdown
+    attributes:
+      value: "Put your gadget's name in the title. This post is public, so don't include your real name, age, address or other private details."
+  - type: input
+    id: player
+    attributes:
+      label: Your player name
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What does it do?
+      description: Mention it here if AI or another person helped.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag a picture into this box.
+  - type: input
+    id: video
+    attributes:
+      label: Video
+      description: A YouTube link, if you have one.
+  - type: textarea
+    id: files
+    attributes:
+      label: Design and program files
+      description: Put your files in a .zip and drag it into this box, so others can build it too.
+  - type: input
+    id: contest
+    attributes:
+      label: Contest number
+      description: Filled in for you if you pressed Enter on a contest. Leave it empty if you're only sharing.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you post
+      options:
+        - label: I made this, or I credited the people who helped, and others may download and use it.
+          required: true

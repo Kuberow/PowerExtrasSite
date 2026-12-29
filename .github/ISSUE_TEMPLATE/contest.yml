@@ -1,0 +1,25 @@
+name: New contest (site owner only)
+description: Contests from anyone else are ignored by the site
+labels: ["contest"]
+body:
+  - type: textarea
+    id: theme
+    attributes:
+      label: What to make
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+      description: The Admin page fills this in. The format is 2027-01-20T18:00:00Z (UTC).
+    validations:
+      required: true
+  - type: input
+    id: prize
+    attributes:
+      label: Prize
+  - type: textarea
+    id: rules
+    attributes:
+      label: Rules
