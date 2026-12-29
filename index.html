@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power Extras gadgets</title>
+<meta name="description" content="Gadget contests and player-made gadgets for the Minecraft mod Create: Power Extras.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&family=Poppins:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--blue:#3d55cc;--deep:#26368f;--paper:#f3f5ff;--ink:#141a3a;--teal:#1f6f82;--pad:#ffab2e;--cyan:#6ff0f2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 12px;overflow-wrap:anywhere}h1{font-size:clamp(32px,5vw,50px)}h2{font-size:32px}h3{font-size:20px}p{margin:0 0 14px;max-width:66ch;overflow-wrap:anywhere}
+a{color:inherit}[hidden]{display:none!important}
+.in{max-width:1180px;margin:auto;padding-inline:20px}section{padding-block:48px}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:0;border-radius:6px;background:var(--pad);color:#231500;font:600 16px Poppins,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #b86f00}
+.btn:active,button:active{transform:translateY(3px);box-shadow:0 1px 0 #b86f00}
+.alt{background:#fff;color:var(--deep);box-shadow:0 4px 0 #b9c3f0}
+:focus-visible{outline:3px solid #ff5d3a;outline-offset:3px}
+input,textarea,select{width:100%;min-height:46px;padding:10px 12px;border:2px solid #aab4e6;border-radius:6px;background:#fff;color:var(--ink);font:16px Poppins,sans-serif}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.small{font-size:14px;margin:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* top */
+header{background:var(--deep);color:#fff}header .in{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:8px}
+header b{margin-right:auto;font-size:18px}header a{padding:10px 0;text-decoration:none;font-weight:600}header a[aria-current]{box-shadow:inset 0 -3px var(--pad)}
+@media(max-width:480px){header .in{gap:4px 14px;padding-inline:14px}header b{font-size:15px}header a{font-size:14px}}
+#note{background:var(--pad);color:#231500;padding:10px 20px;text-align:center;font-size:15px}
+.board{color:#fff;background:var(--blue) repeating-conic-gradient(#4a62d8 0 25%,#0000 0 50%) 0 0/48px 48px}
+.board .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+/* handheld */
+.dev{position:relative;margin-top:44px;padding:20px 20px 30px;background:var(--teal);border-bottom:22px solid #154c5a;box-shadow:14px 14px 0 #1b2a78}
+.dev::before{content:"";position:absolute;right:26px;top:-44px;width:12px;height:44px;background:#8b939c;border-top:14px solid #10151c}
+.scr{background:#070b1e;border:8px solid #10151c;padding:22px;min-height:250px;font-family:"Pixelify Sans",monospace;color:#fff;font-size:19px;line-height:1.35}
+.scr h2{font:600 clamp(27px,4vw,38px)/1.1 "Pixelify Sans",monospace;color:var(--cyan)}.scr .time{color:var(--pad);font-size:clamp(23px,3.4vw,32px)}
+.keys{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:18px;padding:20px 14px;background:#a5513f repeating-conic-gradient(#8f4333 0 25%,#0000 0 50%) 0 0/36px 36px;border-top:8px dashed var(--pad)}
+.keys .btn{background:#d92f38;color:#fff;box-shadow:0 5px 0 #86161d,0 0 0 5px #b9bfc8}
+@media(max-width:800px){.board .in{grid-template-columns:minmax(0,1fr);gap:16px}section{padding-block:34px}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px;margin-top:24px}
+.card{background:#fff;display:flex;flex-direction:column;box-shadow:0 0 0 2px #ccd4f7;border-radius:6px;overflow:hidden}
+.pic{aspect-ratio:16/9;background:#070b1e;color:var(--cyan);display:grid;place-items:center;font:600 26px "Pixelify Sans",monospace;text-align:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.card .bd{padding:18px;display:flex;flex-direction:column;flex:1;gap:8px}.card h3,.card p{margin:0}.card .row{margin-top:auto;padding-top:8px}
+.desc{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
+.win{background:var(--pad);color:#231500;font-weight:700;padding:6px 18px}
+.tools{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}@media(max-width:600px){.tools{grid-template-columns:minmax(0,1fr)}}
+.empty{background:#fff;padding:28px;border-radius:6px;box-shadow:0 0 0 2px #ccd4f7;margin-top:24px}.empty p:last-child{margin:0}
+.line{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding:16px 0;border-top:2px solid #ccd4f7}
+/* admin */
+form{display:grid;gap:18px;max-width:720px}label{display:grid;gap:6px;font-weight:600}label small{font-weight:400;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);color:#fff;padding-block:28px}
+</style></head><body>
+<header><div class="in"><b>Power Extras</b><a href="#contest">Contests</a><a href="#gadgets">Gadgets</a><a href="#admin">Admin</a></div></header>
+<div id="note" role="status" hidden></div>
+<main>
+<div id="v-contest">
+ <section class="board"><div class="in">
+  <div><h1>Build a gadget. Show it off.</h1><p>Design a circuit board, program it in-game and carry it in your pocket. Then share it here, or enter it in a contest.</p>
+  <div class="row"><a class="btn" data-share>Share a gadget</a><a class="btn alt" id="mod" target="_blank" rel="noopener">Get the mod</a></div></div>
+  <div class="dev"><div class="scr" id="screen" aria-live="polite">Loading...</div><div class="keys" id="keys"></div></div>
+ </div></section>
+ <section id="ruleBox" hidden><div class="in"><h2>Rules</h2><p id="rules" style="white-space:pre-line"></p></div></section>
+ <section style="background:#e3e8ff"><div class="in"><h2>All contests</h2><div id="list"></div></div></section>
+</div>
+<div id="v-gadgets" hidden><section><div class="in">
+ <div class="row" style="justify-content:space-between;margin-bottom:20px"><h1 style="margin:0">Player gadgets</h1><a class="btn" data-share>Share a gadget</a></div>
+ <div class="tools"><input id="q" type="search" placeholder="Search gadgets or makers" aria-label="Search gadgets"><select id="fc" aria-label="Contest"></select><select id="so" aria-label="Sort"><option value="new">Newest first</option><option value="top">Most liked</option></select></div>
+ <div id="gal"></div><p class="small" style="margin-top:24px">Gadgets are made by players. Try a download in a spare world first.</p>
+</div></section></div>
+<div id="v-admin" hidden><section><div class="in">
+ <h1>Admin</h1><p>Only the repo owner can publish or approve things. Everything here opens GitHub, where you confirm it.</p>
+ <h2 style="margin-top:32px">New contest</h2>
+ <form id="nf"><label>Contest name<input id="n-name" required maxlength="80" placeholder="Best pocket game"></label>
+ <label>What should people make?<textarea id="n-theme" rows="3" required maxlength="600"></textarea></label>
+ <div class="two"><label>Deadline <small>In your own time zone</small><input id="n-end" type="datetime-local" required></label><label>Prize<input id="n-prize" maxlength="200" value="Featured in the next video"></label></div>
+ <label>Rules<textarea id="n-rules" rows="7" maxlength="2000">Free to enter, one entry each.
+It must work in the current version of the mod.
+Make it yourself, or credit anyone who helped.
+AI help is allowed. Just say so.
+Judged on originality (40%), how well it works (40%) and looks (20%).</textarea></label>
+ <div><button>Continue on GitHub</button></div></form>
+ <h2 style="margin-top:48px">Waiting for approval</h2><p>To approve one, open it and add the <b>approved</b> label. To reject it, close it.</p><div id="pend"></div>
+ <h2 style="margin-top:48px">Picking a winner</h2><p>Open the winning entry and add the <b>winner</b> label. It shows up on the contest straight away. To hide a contest or gadget, close its issue.</p>
+</div></section></div>
+</main>
+<footer><div class="in small">Fan-made gadgets for Create: Power Extras. Not an official Minecraft product, and not approved by or associated with Mojang or Microsoft.</div></footer>
+<script src="config.js"></script>
+<script>{
+const C=window.SITE||{},$=i=>document.getElementById(i),host=location.hostname.toLowerCase();
+let own=C.owner,repo=C.repo;
+if(!own&&host.endsWith('.github.io')){own=host.split('.')[0];repo=location.pathname.split('/').filter(x=>x&&!/\.html$/.test(x))[0]||host}
+const demo=!own||!repo,GH=`https://github.com/${own}/${repo}`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const note=t=>{$('note').textContent=t;$('note').hidden=!t};
+const fields=b=>{const o={};for(const p of ('\n'+(b||'').replace(/\r/g,'')).split(/\n### /).slice(1)){const i=p.indexOf('\n'),v=i<0?'':p.slice(i).trim();const k=p.slice(0,i<0?undefined:i).trim().toLowerCase();if(!(k in o))o[k]=v==='_No response_'?'':v}return o};
+const has=(i,l)=>i.labels.some(x=>x.name===l);
+const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch{return''}};
+const pic=t=>{const m=t.match(/!\[[^\]]*\]\((https:[^)\s]+)\)/)||t.match(/<img[^>]+src="(https:[^"]+)"/);const u=m&&safe(m[1]);return u&&/^(github\.com|([a-z-]+\.)?githubusercontent\.com)$/.test(new URL(u).hostname)?u:''};
+const yt=t=>(t.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/))([\w-]{11})/)||[])[1];
+const file=t=>{const m=t.match(/\]\((https:\/\/github\.com\/[^)\s]+\/files\/[^)\s]+)\)/)||t.match(/(https:\/\/\S+)/);return m?safe(m[1]):''};
+const contest=i=>{const f=fields(i.body);return{n:i.number,name:i.title.replace(/^\[?contest\]?:?\s*/i,'')||'Contest',theme:f['what to make']||'',end:new Date(f.deadline||NaN),prize:f.prize||'',rules:f.rules||'',url:i.html_url}};
+const gadget=i=>{const f=fields(i.body);return{n:i.number,name:i.title.replace(/^\[?gadget\]?:?\s*/i,'')||'Gadget',by:f['your player name']||i.user.login,desc:f['what does it do?']||'',img:pic(f.screenshot||''),yt:yt(f.video||''),vid:safe((f.video||'').match(/https:\S+/)?.[0]),dl:file(f['design and program files']||''),c:parseInt((f['contest number']||'').replace(/\D/g,''))||0,like:i.reactions?.['+1']||0,at:i.created_at,win:has(i,'winner'),ok:has(i,'approved'),url:i.html_url}};
+async function api(label){
+ const k=`pe:${own}/${repo}:${label}`;let old;
+ try{old=JSON.parse(sessionStorage.getItem(k));if(old&&Date.now()-old.t<90000)return old.d}catch{}
+ try{let d=[];for(let p=1;p<=5;p++){const r=await fetch(`https://api.github.com/repos/${own}/${repo}/issues?state=open&labels=${label}&per_page=100&page=${p}`,{headers:{Accept:'application/vnd.github+json'}});if(!r.ok)throw r.status;const j=await r.json();d.push(...j.filter(x=>!x.pull_request));if(j.length<100)break}
+  d=d.map(({number,title,body,html_url,user,labels,reactions,created_at,author_association})=>({number,title,body,html_url,user:{login:user?.login||'ghost'},labels:labels.map(l=>({name:l.name})),reactions:{'+1':reactions?.['+1']},created_at,author_association}));
+  try{sessionStorage.setItem(k,JSON.stringify({t:Date.now(),d}))}catch{}return d}
+ catch(e){if(old)return old.d;throw e}}
+const day=864e5,sample=()=>{const mk=(number,title,b,l,like=0)=>({number,title,body:Object.entries(b).map(([k,v])=>`### ${k}\n\n${v}`).join('\n\n'),html_url:'#',user:{login:'player'},labels:l.map(name=>({name})),reactions:{'+1':like},created_at:new Date(Date.now()-number*36e5).toISOString(),author_association:'OWNER'});
+ return{c:[mk(1,'Best pocket game',{'What to make':'A game that runs on a handheld you built yourself.',Deadline:new Date(Date.now()+18*day).toISOString(),Prize:'Featured in the next video',Rules:$('n-rules').value},['contest']),mk(9,'Most useless gadget',{'What to make':'Something clever that nobody needs.',Deadline:new Date(Date.now()-5*day).toISOString(),Prize:'Bragging rights'},['contest'])],
+ g:[mk(2,'Tiny Snake',{'Your player name':'SampleSteve','What does it do?':'Snake with a high score that survives a restart.','Contest number':'1'},['gadget','approved'],12),mk(3,'Door remote',{'Your player name':'SampleAlex','What does it do?':'Opens my base door over radio from 60 blocks away.'},['gadget','approved'],7),mk(4,'Random beeper',{'Your player name':'SampleZombie','What does it do?':'Beeps when you least expect it.','Contest number':'9'},['gadget','approved','winner'],21),mk(5,'Pocket clock',{'Your player name':'SampleCreeper','What does it do?':'Shows the in-game time.'},['gadget'])]}};
+let cs=[],gs=[],err=false;
+const share=n=>`${GH}/issues/new?template=gadget.yml`+(n?`&contest=${n}`:'');
+const over=c=>!(c.end>Date.now());
+function left(c){let m=Math.max(0,Math.floor((c.end-Date.now())/6e4));const d=Math.floor(m/1440),h=Math.floor(m%1440/60);return d?`${d}d ${h}h left`:h?`${h}h ${m%60}m left`:`${m}m left`}
+const fmt=d=>isNaN(d)?'No deadline set':d.toLocaleString([],{dateStyle:'medium',timeStyle:'short'});
+const winner=c=>gs.find(g=>g.ok&&g.win&&g.c===c.n);
+const count=c=>gs.filter(g=>g.ok&&g.c===c.n).length;
+function card(g){const im=g.img||(g.yt?`https://i.ytimg.com/vi/${g.yt}/hqdefault.jpg`:'');const c=cs.find(c=>c.n===g.c);
+ return`<article class="card">${g.win?'<div class="win">Contest winner</div>':''}<div class="pic">${im?`<img loading="lazy" src="${esc(im)}" alt="Picture of ${esc(g.name)}">`:esc(g.name)}</div><div class="bd"><h3>${esc(g.name)}</h3><p class="small">by ${esc(g.by)}${c?', for '+esc(c.name):''}</p><p class="desc">${esc(g.desc)}</p><div class="row">${g.dl?`<a class="btn" href="${esc(g.dl)}" target="_blank" rel="noopener nofollow">Download</a>`:''}${g.vid?`<a href="${esc(g.vid)}" target="_blank" rel="noopener nofollow">Video</a>`:''}<a href="${esc(g.url)}" target="_blank" rel="noopener">${g.like} ${g.like===1?'like':'likes'}, open post</a></div></div></article>`}
+function gallery(){const q=$('q').value.toLowerCase(),f=+$('fc').value||0;let a=gs.filter(g=>g.ok&&(!f||g.c===f)&&(g.name+g.by+g.desc).toLowerCase().includes(q));
+ a.sort($('so').value==='top'?(x,y)=>y.like-x.like:(x,y)=>y.at.localeCompare(x.at));
+ $('gal').innerHTML=a.length?`<div class="grid">${a.map(card).join('')}</div>`:`<div class="empty"><h3>${gs.some(g=>g.ok)?'Nothing matches':'No gadgets yet'}</h3><p>${gs.some(g=>g.ok)?'Try another search or contest.':'Be the first to share one. It appears here once it has been approved.'}</p></div>`}
+function clock(){const c=cs.find(c=>!over(c)),e=$('left');if(e){if(c)e.textContent=left(c);else draw()}}
+function draw(){
+ const live=cs.filter(c=>!over(c)).sort((a,b)=>a.end-b.end),c=live[0];
+ $('screen').innerHTML=err?'<h2>No signal</h2><p>GitHub could not be reached. Try again in a few minutes.</p>':c?`<h2>${esc(c.name)}</h2><p>${esc(c.theme)}</p><p class="time" id="left">${left(c)}</p>${c.prize?`<p>Prize: ${esc(c.prize)}</p>`:''}<p style="margin:0">${count(c)} ${count(c)===1?'entry':'entries'} so far</p>`:'<h2>No contest right now</h2><p>You can still share a gadget. The next contest will show up on this screen.</p>';
+ $('keys').innerHTML=c?`<a class="btn" data-share="${c.n}">Enter</a><a class="btn" href="#gadgets" data-see="${c.n}">Entries</a>`:'<a class="btn" data-share>Share</a><a class="btn" href="#gadgets">Gadgets</a>';
+ $('ruleBox').hidden=!c?.rules;$('rules').textContent=c?.rules||'';
+ $('list').innerHTML=cs.length?cs.map(c=>{const w=winner(c);return`<div class="line"><div><h3>${esc(c.name)}</h3><p class="small">${over(c)?(w?`Won by ${esc(w.by)} with ${esc(w.name)}`:'Closed, winner coming soon'):`Open until ${esc(fmt(c.end))}`}</p></div><a class="btn alt" href="#gadgets" data-see="${c.n}">See entries (${count(c)})</a></div>`}).join(''):'<p>No contests yet.</p>';
+ const v=$('fc').value;$('fc').innerHTML='<option value="">All gadgets</option>'+cs.map(c=>`<option value="${c.n}">${esc(c.name)}</option>`).join('');$('fc').value=v;if($('fc').selectedIndex<0)$('fc').value='';
+ const p=gs.filter(g=>!g.ok);$('pend').innerHTML=p.length?p.map(g=>`<div class="line"><div><h3>${esc(g.name)}</h3><p class="small">by ${esc(g.by)}</p></div><a class="btn" href="${esc(g.url)}" target="_blank" rel="noopener">Review</a></div>`).join(''):'<div class="empty"><p>Nothing is waiting.</p></div>';
+ document.querySelectorAll('[data-share]').forEach(a=>{a.href=demo?'#contest':share(a.dataset.share);if(!demo){a.target='_blank';a.rel='noopener'}});gallery()}
+function route(){const h=['gadgets','admin'].includes(location.hash.slice(1))?location.hash.slice(1):'contest';for(const v of['contest','gadgets','admin'])$('v-'+v).hidden=v!==h;document.querySelectorAll('header a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.see){$('fc').value=a.dataset.see;gallery()}else if(demo&&(a.dataset.share!==undefined||a.getAttribute('href')==='#')){e.preventDefault();note('This is a preview with sample posts. Sharing works once the site is on GitHub.');scrollTo(0,0)}});
+$('nf').addEventListener('submit',e=>{e.preventDefault();const d=new Date($('n-end').value);if(!(d>Date.now())){note('Pick a deadline in the future.');scrollTo(0,0);return}
+ if(demo){note('This is a preview. Creating contests works once the site is on GitHub.');scrollTo(0,0);return}
+ const u=new URLSearchParams({template:'contest.yml',title:$('n-name').value.trim(),theme:$('n-theme').value.trim(),deadline:d.toISOString(),prize:$('n-prize').value.trim(),rules:$('n-rules').value.trim()});
+ const url=`${GH}/issues/new?${u}`;if(!open(url,'_blank'))location.href=url;note('Press Create on GitHub to publish it. The contest appears here within a couple of minutes.');scrollTo(0,0)});
+for(const i of['q','fc','so'])$(i).addEventListener('input',gallery);
+$('mod').href=C.mod||'https://www.curseforge.com/minecraft/mc-mods/create-power-extras';
+addEventListener('hashchange',route);route();
+(async()=>{try{let c,g;if(demo){({c,g}=sample());note('Preview with sample posts. Real ones replace them once the site is on GitHub.')}else[c,g]=await Promise.all([api('contest'),api('gadget')]);
+ cs=c.filter(i=>['OWNER','MEMBER','COLLABORATOR'].includes(i.author_association)).map(contest).sort((a,b)=>b.end-a.end);gs=g.map(gadget)}catch{err=true}draw();setInterval(clock,30000)})();
+}</script></body></html>
