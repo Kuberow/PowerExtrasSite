@@ -1,0 +1,19 @@
+name: Set up labels
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create contest --color 3d55cc --force
+          gh label create gadget --color 1f6f82 --force
+          gh label create approved --color 2da44e --force
+          gh label create winner --color ffab2e --force
